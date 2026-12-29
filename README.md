@@ -9,7 +9,7 @@ The prototype was fully functional and used to measure how quick adhesive soluti
 
 ![tackyplates_architecture.jpg](tackyplates_architecture.jpg)
 
-Small billiard balls are released via a push/pull solenoid. In order for the balls to stay "on-track" a ball guide was lowered via a servo. The ball track itself was moved via a stepper motor and guided via a threaded spindle. How far the ball travelled was measured via an ultrasonic distance sensor (HC-SR04). Each measurement was written into the sqlite3 database.
+Small billiard balls are released via a push/pull solenoid. In order for the balls to stay "on-track" a ball guide was lowered via a servo. The ball track itself was moved via a DC motor and guided via a threaded spindle. How far the ball travelled was measured via an ultrasonic distance sensor (HC-SR04). Each measurement was written into the sqlite3 database.
 
 ## Demo of UI
 
